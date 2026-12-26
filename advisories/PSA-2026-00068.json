@@ -6,7 +6,7 @@
     "PSA-2026-00068-1"
   ],
   "published": "2026-10-16T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "\"PwnEscape\" Guest-to-Host KVM Escape — proxmox-kernel, fixed in 7.0.14-24",
   "affected": [
     {

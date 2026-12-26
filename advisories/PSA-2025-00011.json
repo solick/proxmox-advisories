@@ -5,7 +5,7 @@
     "PSA-2025-00011-1"
   ],
   "published": "2025-07-09T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Lack of support for OVS bridges in nftables-based firewall (tech-preview) — pve-firewall, pve-container, qemu-server, fixed in 5.1.2, 5.2.7, 8.3.14",
   "affected": [
     {

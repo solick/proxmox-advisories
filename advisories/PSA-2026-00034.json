@@ -5,7 +5,7 @@
     "PSA-2026-00034-1"
   ],
   "published": "2026-08-03T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "missing validation of comment field in firewall API — pve-firewall, fixed in 6.0.5, 5.1.3",
   "affected": [
     {

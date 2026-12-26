@@ -6,7 +6,7 @@
     "PSA-2026-00148-1"
   ],
   "published": "2026-12-23T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "QEMU guest to host escape via vhost-net — pve-qemu-kvm, fixed in 11.1.3-5",
   "affected": [
     {

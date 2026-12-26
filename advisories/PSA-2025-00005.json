@@ -26,7 +26,7 @@
     "PSA-2025-00005-1"
   ],
   "published": "2025-03-06T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Various SecureBoot bypasses, data integrity violations and sensitive data leaks in Grub — grub-pc-bin, grub-efi-amd64-bin, grub-efi-amd64-unsigned, grub-efi-amd64-signed, proxmox-secure-boot-policies, proxmox-secure-boot-policies-amd64-signed, fixed in 2.06-13+pmx5, 1+2.06+13+pmx5, 0.0~git20240117.c443a5f-5",
   "affected": [
     {

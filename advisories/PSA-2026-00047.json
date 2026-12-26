@@ -5,7 +5,7 @@
     "PSA-2026-00047-1"
   ],
   "published": "2026-09-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "newline injection into firewall config files — pve-firewall, libpve-common-perl, fixed in 6.0.6, 9.2.2",
   "affected": [
     {

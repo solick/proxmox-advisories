@@ -7,7 +7,7 @@
     "PSA-2026-00012-1"
   ],
   "published": "2026-04-15T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Corosync: DoS via malformed packets in unencrypted clusters — corosync, fixed in 3.1.10-pve2, 3.1.10-pve2~bpo12+1",
   "affected": [
     {

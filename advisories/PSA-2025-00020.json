@@ -5,7 +5,7 @@
     "PSA-2025-00020-1"
   ],
   "published": "2025-10-27T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Missing protections against malicious backup clients with S3-backed datastores — proxmox-backup-server, fixed in 4.0.18-1",
   "affected": [
     {

@@ -5,7 +5,7 @@
     "PSA-2026-00099-1"
   ],
   "published": "2026-11-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Incomplete validation of UPID when handling \"stop task\" API requests — librust-proxmox-rest-server-dev, proxmox-backup-server, proxmox-datacenter-manager, fixed in 1.1.1-1, 4.2.7-1, 1.1.8",
   "affected": [
     {

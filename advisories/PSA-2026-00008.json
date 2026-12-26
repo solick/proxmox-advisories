@@ -5,7 +5,7 @@
     "PSA-2026-00008-1"
   ],
   "published": "2026-03-03T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "User Enumeration Vulnerability in Proxmox Backup Server API Token Authentication — proxmox-backup-server, fixed in 4.1.4-1, 3.4.8-3",
   "affected": [
     {

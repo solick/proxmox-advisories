@@ -6,7 +6,7 @@
     "PSA-2026-00018-1"
   ],
   "published": "2026-04-30T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "\"copy.fail\" local privilege escalation via AF_ALG socket — pve-container, proxmox-kernel, fixed in 6.1.5, 5.3.5, 6.17.13-6, 6.14.11-7, 6.14.11-7-bpo12, 6.8.12-22",
   "affected": [
     {

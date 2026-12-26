@@ -5,7 +5,7 @@
     "PSA-2025-00001-1"
   ],
   "published": "2025-01-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Image format confusion with hot-changed CDROM media — qemu-server, fixed in 8.3.5",
   "affected": [
     {

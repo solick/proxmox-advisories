@@ -5,7 +5,7 @@
     "PSA-2024-00016-1"
   ],
   "published": "2024-12-18T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "XSS via Qemu guest agent response — pve-manager, fixed in 8.3.2",
   "affected": [
     {

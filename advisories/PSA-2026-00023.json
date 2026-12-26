@@ -5,7 +5,7 @@
     "PSA-2026-00023-1"
   ],
   "published": "2026-05-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "LXC config injection / local privilege escalation via env property — pve-container, fixed in 6.1.8",
   "affected": [
     {

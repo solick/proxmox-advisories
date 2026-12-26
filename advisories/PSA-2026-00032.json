@@ -6,7 +6,7 @@
     "PSA-2026-00032-1"
   ],
   "published": "2026-07-29T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "\"OVSWrap\" local privilege escalation issue in OpenVSwitch — proxmox-kernel, fixed in 7.0.14-8, 6.17.13-21, 6.8.12-39",
   "affected": [
     {

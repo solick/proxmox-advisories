@@ -5,7 +5,7 @@
     "PSA-2026-00041-1"
   ],
   "published": "2026-08-13T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "missing filename reference validation in backup manifests — proxmox-backup-server, fixed in 4.2.5-1, 3.4.9-1",
   "affected": [
     {

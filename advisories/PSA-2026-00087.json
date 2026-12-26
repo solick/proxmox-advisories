@@ -5,7 +5,7 @@
     "PSA-2026-00087-1"
   ],
   "published": "2026-11-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Missing privilege check in sync-job modification allows denial of service — proxmox-backup-server, fixed in 4.2.9-1",
   "affected": [
     {

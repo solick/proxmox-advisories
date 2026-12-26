@@ -6,7 +6,7 @@
     "PSA-2026-00038-1"
   ],
   "published": "2026-08-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "TONTOU kernel memory leak via branch predictor re-poisoning — proxmox-kernel, fixed in 7.0.14-11, 6.8.12-41",
   "affected": [
     {

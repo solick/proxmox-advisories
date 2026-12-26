@@ -14,7 +14,7 @@
     "PSA-2024-00001-1"
   ],
   "published": "2024-01-24T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "PixieFAIL EDK2 PXE vulnerabilities — pve-edk2-firmware-ovmf, pve-edk2-firmware, fixed in 4.2023.08-3, 4.20230228-4~bpo11+2",
   "affected": [
     {

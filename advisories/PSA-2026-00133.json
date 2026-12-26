@@ -5,7 +5,7 @@
     "PSA-2026-00133-1"
   ],
   "published": "2026-12-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Arbitrary host file/blockdev write via remote migration — qemu-server, fixed in 9.2.25",
   "affected": [
     {

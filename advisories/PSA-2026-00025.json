@@ -14,7 +14,7 @@
     "PSA-2026-00025-1"
   ],
   "published": "2026-06-01T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Several vulnerabilities found in the Linux kernel — proxmox-kernel, fixed in 7.0.6-2, 6.17.13-13, 6.8.12-28",
   "affected": [
     {

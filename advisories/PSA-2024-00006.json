@@ -5,7 +5,7 @@
     "PSA-2024-00006-1"
   ],
   "published": "2024-03-28T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "perl PVE API client certificate validation failure if fingerprint is not passed — libpve-api-client-perl, fixed in 3.3.2, 3.2-2",
   "affected": [
     {

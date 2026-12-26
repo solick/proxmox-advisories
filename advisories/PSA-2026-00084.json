@@ -5,7 +5,7 @@
     "PSA-2026-00084-1"
   ],
   "published": "2026-11-03T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Guest overwrite due to incorrect application of pool ACLs — qemu-server, pve-container, fixed in 9.2.13, 6.1.15",
   "affected": [
     {

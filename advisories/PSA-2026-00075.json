@@ -5,7 +5,7 @@
     "PSA-2026-00075-1"
   ],
   "published": "2026-10-30T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Missing validation of xterm.js URL parameters — pve-xtermjs, fixed in 6.0.0-3",
   "affected": [
     {

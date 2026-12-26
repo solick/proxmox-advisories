@@ -5,7 +5,7 @@
     "PSA-2026-00010-1"
   ],
   "published": "2026-03-13T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "\"Crackarmor\" apparmor vulnerabilities — proxmox-kernel, fixed in 6.8.12-20, 6.14.11-6-bpo12, 6.14.11-6, 6.17.13-2",
   "affected": [
     {

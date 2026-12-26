@@ -5,7 +5,7 @@
     "PSA-2026-00142-1"
   ],
   "published": "2026-12-22T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Missing validation of values in perlmod String conversions — librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl, fixed in 0.15.0-1, 0.16.9, 0.8.6",
   "affected": [
     {

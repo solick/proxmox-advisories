@@ -5,7 +5,7 @@
     "PSA-2026-00118-1"
   ],
   "published": "2026-11-27T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Empty passwords forwarded to LDAP/AD servers — librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager, fixed in 1.1.2-1, 4.2.9-1, 1.1.10",
   "affected": [
     {

@@ -5,7 +5,7 @@
     "PSA-2026-00006-1"
   ],
   "published": "2026-03-03T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "User Enumeration Vulnerability in Proxmox VE API Token Authentication — pve-manager, fixed in 9.1.5, 8.4.17",
   "affected": [
     {

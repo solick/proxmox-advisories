@@ -6,7 +6,7 @@
     "PSA-2024-00009-1"
   ],
   "published": "2024-09-23T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Proxmox VE/Mail Gateway API: post-authentication privileged file read vulnerabilities — pve-manager, libpve-storage-perl, libpve-http-server-perl, libpve-common-perl, pmg-api, fixed in 8.2.7, 8.2.5, 5.1.1, 8.2.3, 8.1.4, 7.4-19, 7.4-4, 4.3.0, 7.3-12",
   "affected": [
     {

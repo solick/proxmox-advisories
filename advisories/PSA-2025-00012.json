@@ -5,7 +5,7 @@
     "PSA-2025-00012-1"
   ],
   "published": "2025-07-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Incomplete exclusion of the NTFS module in Grub2 with Secure Boot — grub-efi-amd64-signed, fixed in 1+2.06+13+pmx7",
   "affected": [
     {

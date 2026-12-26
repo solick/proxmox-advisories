@@ -5,7 +5,7 @@
     "PSA-2026-00131-1"
   ],
   "published": "2026-12-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Arbitrary host file write via suspend mode container backup — pve-container, fixed in 6.1.30",
   "affected": [
     {

@@ -5,7 +5,7 @@
     "PSA-2026-00127-1"
   ],
   "published": "2026-12-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Insecure permissions on /etc/corosync/authkey — libpve-cluster-api-perl, fixed in 9.1.18",
   "affected": [
     {

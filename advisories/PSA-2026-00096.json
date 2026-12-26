@@ -5,7 +5,7 @@
     "PSA-2026-00096-1"
   ],
   "published": "2026-11-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "PDM: token secrets file writable by unprivileged API daemon user — proxmox-datacenter-manager, fixed in 1.1.9",
   "affected": [
     {

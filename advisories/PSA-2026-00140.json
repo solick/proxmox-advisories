@@ -5,7 +5,7 @@
     "PSA-2026-00140-1"
   ],
   "published": "2026-12-22T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Handling of passwordless or expired PAM accounts — libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager, fixed in 9.2.5, 9.1.11, 1.0.6-1, 4.2.16-3, 1.2.2",
   "affected": [
     {

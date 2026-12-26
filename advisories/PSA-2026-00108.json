@@ -5,7 +5,7 @@
     "PSA-2026-00108-1"
   ],
   "published": "2026-11-26T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "rrdcached arbitrary file write — rrdcached, fixed in 1.7.2-4.2+pve5",
   "affected": [
     {

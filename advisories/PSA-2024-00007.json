@@ -9,7 +9,7 @@
     "PSA-2024-00007-1"
   ],
   "published": "2024-06-28T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Shim bootloader remote code execution via http response — shim-unsigned, shim-signed, fixed in 15.8, 1.40+pmx1+15.8",
   "affected": [
     {

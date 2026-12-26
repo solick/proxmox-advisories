@@ -5,7 +5,7 @@
     "PSA-2024-00013-1"
   ],
   "published": "2024-12-11T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Proxmox VE OVA/OVF importer: Insufficient validation of untrusted input — libpve-storage-perl, fixed in 8.2.9",
   "affected": [
     {

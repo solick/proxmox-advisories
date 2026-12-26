@@ -5,7 +5,7 @@
     "PSA-2025-00002-1"
   ],
   "published": "2025-01-21T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "UI: missing HTML-encoding of potentially user-provided data — pve-manager, proxmox-widget-toolkit, fixed in 8.3.3, 4.3.4",
   "affected": [
     {

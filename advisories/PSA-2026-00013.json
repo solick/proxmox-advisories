@@ -5,7 +5,7 @@
     "PSA-2026-00013-1"
   ],
   "published": "2026-04-24T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "OVA import XML XXE file disclosure and server-side request forgery — libpve-storage-perl, fixed in 9.1.2, 8.3.8",
   "affected": [
     {

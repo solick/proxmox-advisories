@@ -5,7 +5,7 @@
     "PSA-2024-00014-1"
   ],
   "published": "2024-12-11T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "image format confusion issues — qemu-server, libpve-storage-perl, proxmox-backup-file-restore, fixed in 8.3.2, 8.3.0, 3.3.2-1",
   "affected": [
     {

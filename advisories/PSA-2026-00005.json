@@ -5,7 +5,7 @@
     "PSA-2026-00005-1"
   ],
   "published": "2026-02-17T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Bypass of mail filters through confusion of the MIME Parser — pmg-api, libmime-tools-perl, fixed in 8.2.10, 5.515-1+pmg1~bpo12+1, 9.0.6, 5.515-1+pmg1",
   "affected": [
     {

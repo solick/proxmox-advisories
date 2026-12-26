@@ -5,7 +5,7 @@
     "PSA-2026-00044-1"
   ],
   "published": "2026-09-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "XSS in various UI components — pve-manager, proxmox-widget-toolkit, fixed in 9.2.11, 5.2.8, 8.4.21, 4.3.18",
   "affected": [
     {

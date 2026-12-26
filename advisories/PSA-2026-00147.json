@@ -5,7 +5,7 @@
     "PSA-2026-00147-1"
   ],
   "published": "2026-12-23T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "PMG: Several vulnerabilities found in SpamAssassin — proxmox-spamassassin, fixed in 4.0.3-1",
   "affected": [
     {

@@ -5,7 +5,7 @@
     "PSA-2025-00004-1"
   ],
   "published": "2025-02-25T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Automatic format detection in vma create, used for template VMs — pve-qemu-kvm, fixed in 9.0.2-5",
   "affected": [
     {

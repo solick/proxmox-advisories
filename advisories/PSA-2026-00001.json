@@ -5,7 +5,7 @@
     "PSA-2026-00001-1"
   ],
   "published": "2026-01-13T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Authenticated Remote Code Execution via shell injection — pmg-api, fixed in 8.2.7, 9.0.3",
   "affected": [
     {

@@ -5,7 +5,7 @@
     "PSA-2026-00105-1"
   ],
   "published": "2026-11-26T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Missing redaction of sensitive information in system report — pve-manager, fixed in 9.2.29",
   "affected": [
     {

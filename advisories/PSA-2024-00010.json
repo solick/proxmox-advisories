@@ -5,7 +5,7 @@
     "PSA-2024-00010-1"
   ],
   "published": "2024-11-20T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Proxmox VE iSCSI plugin volume path confusion — version, fixed in 8.2.6",
   "affected": [
     {

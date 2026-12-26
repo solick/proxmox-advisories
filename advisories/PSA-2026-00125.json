@@ -5,7 +5,7 @@
     "PSA-2026-00125-1"
   ],
   "published": "2026-12-10T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "LXC host file leak during setup — pve-container, fixed in 6.1.29",
   "affected": [
     {

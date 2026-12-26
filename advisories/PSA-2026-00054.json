@@ -5,7 +5,7 @@
     "PSA-2026-00054-1"
   ],
   "published": "2026-10-07T00:00:00Z",
-  "modified": "2026-12-26T17:54:12Z",
+  "modified": "2026-12-26T17:55:41Z",
   "summary": "Out-of-bounds read when processing malformed fixed-size index file — proxmox-backup-server, proxmox-backup-client, fixed in 4.2.8-1",
   "affected": [
     {
