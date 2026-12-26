@@ -920,11 +920,6 @@
       "id": "PSA-2026-00147",
       "modified": "2026-12-26T17:54:12Z",
       "path": "advisories/PSA-2026-00147.json"
-    },
-    {
-      "id": "PSA-2026-00148",
-      "modified": "2026-12-26T17:54:12Z",
-      "path": "advisories/PSA-2026-00148.json"
     }
   ]
 }
