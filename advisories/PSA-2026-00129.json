@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00129",
+  "aliases": [
+    "PSA-2026-00129-1"
+  ],
+  "published": "2026-12-16T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Authentication bypass in ticket/TFA handling — pmg-api, fixed in 9.1.10",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878506"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 878506,
+    "fixed_in_raw": [
+      "- pmg-api >= 9.1.10"
+    ]
+  }
+}

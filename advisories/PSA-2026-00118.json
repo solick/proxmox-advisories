@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00118",
+  "aliases": [
+    "PSA-2026-00118-1"
+  ],
+  "published": "2026-11-27T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Empty passwords forwarded to LDAP/AD servers — librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager, fixed in 1.1.2-1, 4.2.9-1, 1.1.10",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "librust-proxmox-ldap-dev"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.2-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.9-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-datacenter-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877005"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pbs",
+      "pdm"
+    ],
+    "revision": 1,
+    "forum_post_id": 877004,
+    "fixed_in_raw": [
+      "- librust-proxmox-ldap-dev >= 1.1.2-1",
+      "- proxmox-backup-server >= 4.2.9-1",
+      "- proxmox-datacenter-manager >= 1.1.10"
+    ]
+  }
+}

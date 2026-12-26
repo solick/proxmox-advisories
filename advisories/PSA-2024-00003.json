@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00003",
+  "aliases": [
+    "CVE-2023-6683",
+    "PSA-2024-00003-1"
+  ],
+  "published": "2024-03-28T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "QEMU denial of service via VNC client clipboard access — pve-qemu-kvm, fixed in 8.1.5-1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-qemu-kvm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.1.5-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-676281"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 676281,
+    "fixed_in_raw": [
+      "pve-qemu-kvm >= 8.1.5-1 (Proxmox Virtual Environment 8.x)"
+    ]
+  }
+}

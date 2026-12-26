@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00012",
+  "aliases": [
+    "PSA-2025-00012-1"
+  ],
+  "published": "2025-07-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Incomplete exclusion of the NTFS module in Grub2 with Secure Boot — grub-efi-amd64-signed, fixed in 1+2.06+13+pmx7",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "grub-efi-amd64-signed"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1+2.06+13+pmx7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-782751"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-782752"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-782753"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve",
+      "pbs",
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 782751,
+    "fixed_in_raw": [
+      "grub-efi-amd64-signed 1+2.06+13+pmx7"
+    ]
+  }
+}

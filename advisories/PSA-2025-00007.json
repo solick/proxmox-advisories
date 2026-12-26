@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00007",
+  "aliases": [
+    "PSA-2025-00007-1"
+  ],
+  "published": "2025-04-17T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "qemu: ISO files modifiable from guests under certain configurations — qemu-server, fixed in 8.3.10",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "qemu-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-764654"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 764654,
+    "fixed_in_raw": [
+      "qemu-server >= 8.3.10",
+      "Starting with this version:",
+      "- VM start requires explicitly setting media for any drive with an attached ISO file.",
+      "- Attaching an ISO file to a drive requires explicitly setting media=cdrom, which implies read-only access.",
+      "If your usecase requires setting media=disk for a drive with an attached ISO file, you can still edit the VM config manually as root."
+    ]
+  }
+}

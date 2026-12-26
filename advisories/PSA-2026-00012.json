@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00012",
+  "aliases": [
+    "CVE-2026-35091",
+    "CVE-2026-35092",
+    "PSA-2026-00012-1"
+  ],
+  "published": "2026-04-15T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Corosync: DoS via malformed packets in unencrypted clusters — corosync, fixed in 3.1.10-pve2, 3.1.10-pve2~bpo12+1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "corosync"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.1.10-pve2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "corosync"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.1.10-pve2~bpo12+1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-848636"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 848636,
+    "fixed_in_raw": [
+      "- corosync >= 3.1.10-pve2 (PVE 9.x)",
+      "- corosync >= 3.1.10-pve2~bpo12+1 (PVE 8.x)"
+    ]
+  }
+}

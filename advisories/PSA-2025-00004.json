@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00004",
+  "aliases": [
+    "PSA-2025-00004-1"
+  ],
+  "published": "2025-02-25T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Automatic format detection in vma create, used for template VMs — pve-qemu-kvm, fixed in 9.0.2-5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-qemu-kvm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.2-5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-751203"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 751203,
+    "fixed_in_raw": [
+      "pve-qemu-kvm 9.0 >= 9.0.2-5 or pve-qemu-kvm >= 9.1.2-3 and qemu-server >= 8.3.8"
+    ]
+  }
+}

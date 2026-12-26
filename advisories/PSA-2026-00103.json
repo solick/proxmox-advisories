@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00103",
+  "aliases": [
+    "CVE-2026-99362",
+    "PSA-2026-00103-1"
+  ],
+  "published": "2026-11-26T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "nfs2root: pre-auth root RCE via nfsd — proxmox-kernel, fixed in 7.0.14-30, 7.3.3-1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bullseye",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.14-30"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.3"
+            },
+            {
+              "fixed": "7.3.3-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876848"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 876848,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.14-30-pve (or later, for the default 7.0 kernel series)",
+      "- proxmox-kernel-7.3.3-1-pve (or later, for the opt-in 7.3 kernel series)"
+    ]
+  }
+}

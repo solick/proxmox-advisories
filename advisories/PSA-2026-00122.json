@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00122",
+  "aliases": [
+    "PSA-2026-00122-1"
+  ],
+  "published": "2026-12-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "User config newline injection via OIDC claims — libpve-access-control, fixed in 9.2.4",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-access-control"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878103"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 878103,
+    "fixed_in_raw": [
+      "- libpve-access-control >= 9.2.4",
+      "Edit 2026-12-14: expand reporter credit"
+    ]
+  }
+}

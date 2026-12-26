@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00024",
+  "aliases": [
+    "PSA-2026-00024-1"
+  ],
+  "published": "2026-05-29T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"CIFSwitch\" local privilege escalation — proxmox-kernel, fixed in 7.0.2-7, 6.17.13-12, 6.8.12-27",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.2-7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-27"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-855136"
+    },
+    {
+      "type": "WEB",
+      "url": "https://heyitsas.im/posts/cifswitch"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 855136,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.2-7-pve (Trixie-based products)",
+      "- proxmox-kernel-6.17.13-12-pve (Trixie-based products)",
+      "- proxmox-kernel-6.8.12-27-pve (Bookworm-based products)"
+    ]
+  }
+}

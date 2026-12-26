@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00013",
+  "aliases": [
+    "PSA-2024-00013-1"
+  ],
+  "published": "2024-12-11T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Proxmox VE OVA/OVF importer: Insufficient validation of untrusted input — libpve-storage-perl, fixed in 8.2.9",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-storage-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-728368"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 728368,
+    "fixed_in_raw": [
+      "- libpve-storage-perl 8.2.9",
+      "- libpve-storage-perl <= 8.2.7 are unaffected as these versions do not implement OVA/OVF uploads"
+    ]
+  }
+}

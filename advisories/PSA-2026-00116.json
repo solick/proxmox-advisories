@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00116",
+  "aliases": [
+    "PSA-2026-00116-1"
+  ],
+  "published": "2026-11-27T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "incomplete privilege checks for API token creation — libpve-access-control, proxmox-backup-server, proxmox-datacenter-manager, fixed in 9.2.1, 4.2.12-1, 1.1.10",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-access-control"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.12-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-datacenter-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876996"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876997"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-876998"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve",
+      "pbs",
+      "pdm"
+    ],
+    "revision": 1,
+    "forum_post_id": 876996,
+    "fixed_in_raw": [
+      "- libpve-access-control >= 9.2.1",
+      "- proxmox-backup-server >= 4.2.12-1",
+      "- proxmox-datacenter-manager >= 1.1.10"
+    ]
+  }
+}

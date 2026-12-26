@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00011",
+  "aliases": [
+    "PSA-2025-00011-1"
+  ],
+  "published": "2025-07-09T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Lack of support for OVS bridges in nftables-based firewall (tech-preview) — pve-firewall, pve-container, qemu-server, fixed in 5.1.2, 5.2.7, 8.3.14",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-firewall"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.1.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.2.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "qemu-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-782497"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 782497,
+    "fixed_in_raw": [
+      "pve-firewall >= 5.1.2, pve-container >= 5.2.7, qemu-server >= 8.3.14"
+    ]
+  }
+}

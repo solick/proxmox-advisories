@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00020",
+  "aliases": [
+    "CVE-2026-46300",
+    "PSA-2026-00020-1"
+  ],
+  "published": "2026-05-18T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"Fragnesia\" local privilege escalation — proxmox-kernel, fixed in 7.0.2-3, 6.17.13-8, 6.14.11-9, 6.8.12-24, 6.14.11-9-bpo12",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.2-3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-24"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-9-bpo12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-853200"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/v12-security/pocs/tree/main/fragnesia"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 853200,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.2-3-pve or later (Trixie-based products)",
+      "- proxmox-kernel-6.17.13-8-pve or later (Trixie-based products)",
+      "- proxmox-kernel-6.14.11-9-pve or later (Trixie-based products)",
+      "- proxmox-kernel-6.8.12-24-pve or later (Bookworm-based products)",
+      "- proxmox-kernel-6.14.11-9-bpo12-pve or later (Bookworm-based products)"
+    ]
+  }
+}

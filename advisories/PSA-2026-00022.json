@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00022",
+  "aliases": [
+    "CVE-2026-43494",
+    "PSA-2026-00022-2"
+  ],
+  "published": "2026-05-29T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"pintheft\" local privilege escalation — proxmox-kernel, fixed in 7.0.2-5, 6.17.13-10, 6.8.12-25",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.2-5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-25"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-855134"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/v12-security/pocs/tree/main/pintheft"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 2,
+    "forum_post_id": 855134,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.2-5-pve or later (Trixe-based products)",
+      "- proxmox-kernel-6.17.13-10-pve or later (Trixie-based products)",
+      "- proxmox-kernel-6.8.12-25-pve or later (Bookworm-based products)"
+    ]
+  }
+}

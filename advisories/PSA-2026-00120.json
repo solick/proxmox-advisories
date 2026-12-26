@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00120",
+  "aliases": [
+    "PSA-2026-00120-1"
+  ],
+  "published": "2026-12-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Incomplete XSS mitigation in consent-text datacenter option — libpve-cluster-perl, fixed in 9.1.12",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-cluster-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878101"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 878101,
+    "fixed_in_raw": [
+      "- libpve-cluster-perl >= 9.1.12"
+    ]
+  }
+}

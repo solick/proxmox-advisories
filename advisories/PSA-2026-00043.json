@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00043",
+  "aliases": [
+    "CVE-2023-54391",
+    "PSA-2026-00043-1"
+  ],
+  "published": "2026-09-01T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Authentication bypass in EOL Proxmox VE 7 release — libpve-access-control, fixed in 8.0.4",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-access-control"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.0.4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-867929"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 867929,
+    "fixed_in_raw": [
+      "libpve-access-control 8.0.4 (released 2023-07-20) and all later versions. No supported Proxmox VE release is affected."
+    ]
+  }
+}

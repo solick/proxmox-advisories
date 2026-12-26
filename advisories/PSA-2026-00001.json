@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00001",
+  "aliases": [
+    "PSA-2026-00001-1"
+  ],
+  "published": "2026-01-13T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Authenticated Remote Code Execution via shell injection — pmg-api, fixed in 8.2.7, 9.0.3",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-831054"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 831054,
+    "fixed_in_raw": [
+      "pmg-api >= 8.2.7 (PMG 8.x), pmg-api >= 9.0.3 (PMG 9.x)"
+    ]
+  }
+}

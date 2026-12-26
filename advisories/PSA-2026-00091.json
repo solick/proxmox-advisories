@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00091",
+  "aliases": [
+    "CVE-2026-116264",
+    "CVE-2026-116265",
+    "CVE-2026-116266",
+    "CVE-2026-116267",
+    "CVE-2026-116268",
+    "CVE-2026-116269",
+    "CVE-2026-116270",
+    "CVE-2026-116271",
+    "CVE-2026-116272",
+    "CVE-2026-116273",
+    "PSA-2026-00091-1"
+  ],
+  "published": "2026-11-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "PMG: Several issues in libmime-tools-perl — libmime-tools-perl, pmg-api, fixed in 5.515-1+pmg3, 9.1.5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libmime-tools-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.515-1+pmg3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875372"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 875372,
+    "fixed_in_raw": [
+      "libmime-tools-perl (>= 5.515-1+pmg3), pmg-api (>= 9.1.5)"
+    ]
+  }
+}

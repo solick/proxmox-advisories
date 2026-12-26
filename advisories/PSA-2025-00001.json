@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00001",
+  "aliases": [
+    "PSA-2025-00001-1"
+  ],
+  "published": "2025-01-21T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Image format confusion with hot-changed CDROM media — qemu-server, fixed in 8.3.5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "qemu-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-740756"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 740756,
+    "fixed_in_raw": [
+      "qemu-server >= 8.3.5"
+    ]
+  }
+}

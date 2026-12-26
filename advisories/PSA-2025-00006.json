@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00006",
+  "aliases": [
+    "PSA-2025-00006-1"
+  ],
+  "published": "2025-03-12T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "SDN: missing TLS certificate validation for external IPAM/DNS plugins — pve-network, pve-manager, fixed in 0.10.1, 8.3.5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-network"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.10.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-755234"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 755234,
+    "fixed_in_raw": [
+      "This is fixed in pve-network >= 0.10.1.",
+      "Note that you will need to update the configuration of any built-in NetBox, phpIPAM, or PowerDNS plugins if they are set up with a self-signed TLS certificate that is not in the certificate trust store of your Proxmox VE nodes.",
+      "In this case, you will need to add the SHA256 fingerprint of that certificate to the plugin's configuration. With pve-manager >= 8.3.5, you can do this using the Proxmox VE web interface (Datacenter → SDN → Options → IPAM & DNS sections),"
+    ]
+  }
+}

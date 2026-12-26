@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00007",
+  "aliases": [
+    "PSA-2026-00007-1"
+  ],
+  "published": "2026-03-03T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Stored XSS in network interfaces comment — proxmox-widget-toolkit, fixed in 5.1.8, 4.3.16",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.1.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.3.16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-841344"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 841344,
+    "fixed_in_raw": [
+      "- proxmox-widget-toolkit >= 5.1.8 (PVE 9.x)",
+      "- proxmox-widget-toolkit >= 4.3.16 (PVE 8.x)"
+    ]
+  }
+}

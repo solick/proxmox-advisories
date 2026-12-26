@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00002",
+  "aliases": [
+    "PSA-2026-00002-1"
+  ],
+  "published": "2026-01-13T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Authenticated Remote Code Execution via shell injection — pve-manager, fixed in 8.4.16, 9.1.4",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.4.16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-831055"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 831055,
+    "fixed_in_raw": [
+      "pve-manager >= 8.4.16 (Proxmox VE 8), pve-manager >= 9.1.4 (Proxmox VE 9)"
+    ]
+  }
+}

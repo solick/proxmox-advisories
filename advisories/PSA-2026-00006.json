@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00006",
+  "aliases": [
+    "PSA-2026-00006-1"
+  ],
+  "published": "2026-03-03T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "User Enumeration Vulnerability in Proxmox VE API Token Authentication — pve-manager, fixed in 9.1.5, 8.4.17",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.4.17"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-841343"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 841343,
+    "fixed_in_raw": [
+      "- pve-manager 9.1.5 (PVE 9.x)",
+      "- pve-manager 8.4.17 (PVE 8.x)"
+    ]
+  }
+}

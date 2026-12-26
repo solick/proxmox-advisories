@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00005",
+  "aliases": [
+    "PSA-2026-00005-1"
+  ],
+  "published": "2026-02-17T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Bypass of mail filters through confusion of the MIME Parser — pmg-api, libmime-tools-perl, fixed in 8.2.10, 5.515-1+pmg1~bpo12+1, 9.0.6, 5.515-1+pmg1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libmime-tools-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.515-1+pmg1~bpo12+1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.515-1+pmg1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-838667"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 838667,
+    "fixed_in_raw": [
+      "- Proxmox Mail Gateway 8: pmg-api >= 8.2.10, libmime-tools-perl >= 5.515-1+pmg1~bpo12+1",
+      "- Proxmox Mail Gateway 9: pmg-api >= 9.0.6, libmime-tools-perl >= 5.515-1+pmg1"
+    ]
+  }
+}

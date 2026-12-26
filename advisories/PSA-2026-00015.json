@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00015",
+  "aliases": [
+    "PSA-2026-00015-1"
+  ],
+  "published": "2026-04-24T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Missing HA permission checks when auto-adding guest on create/restore — qemu-server, pve-container, fixed in 9.1.8, 6.1.4",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "qemu-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-849972"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 849972,
+    "fixed_in_raw": [
+      "- qemu-server >= 9.1.8, (PVE 9.x)",
+      "- pve-container >= 6.1.4 (PVE 9.x)"
+    ]
+  }
+}

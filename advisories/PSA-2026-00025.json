@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00025",
+  "aliases": [
+    "CVE-2026-47337",
+    "CVE-2026-47334",
+    "CVE-2026-47333",
+    "CVE-2026-47332",
+    "CVE-2026-47330",
+    "CVE-2026-47329",
+    "CVE-2026-47327",
+    "CVE-2026-47328",
+    "CVE-2026-47326",
+    "PSA-2026-00025-1"
+  ],
+  "published": "2026-06-01T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Several vulnerabilities found in the Linux kernel — proxmox-kernel, fixed in 7.0.6-2, 6.17.13-13, 6.8.12-28",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.6-2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-28"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-855587"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 855587,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.6-2-pve (Trixie-based products)",
+      "- proxmox-kernel-6.17.13-13-pve (Trixie-based products)",
+      "- proxmox-kernel-6.8.12-28-pve (Bookworm-based products)"
+    ]
+  }
+}

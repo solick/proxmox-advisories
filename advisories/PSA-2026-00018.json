@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00018",
+  "aliases": [
+    "CVE-2026-31431",
+    "PSA-2026-00018-1"
+  ],
+  "published": "2026-04-30T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"copy.fail\" local privilege escalation via AF_ALG socket — pve-container, proxmox-kernel, fixed in 6.1.5, 5.3.5, 6.17.13-6, 6.14.11-7, 6.14.11-7-bpo12, 6.8.12-22",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-7-bpo12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-850782"
+    },
+    {
+      "type": "WEB",
+      "url": "https://copy.fail"
+    },
+    {
+      "type": "WEB",
+      "url": "https://xint.io/blog/copy-fail-linux-distributions"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 850782,
+    "fixed_in_raw": [
+      "- proxmox-kernel-6.17.13-6-pve or later (PVE 9.x, PBS 4.x, PDM 1.x, PMG 9.x)",
+      "- proxmox-kernel-6.14.11-7-pve or later (PVE 9.x, PBS 4.x, PDM 1.x, PMG 9.x)",
+      "- proxmox-kernel-6.14.11-7-bpo12-pve or later (PVE 8.x, PBS 3.x, PMG 8.x)",
+      "- proxmox-kernel-6.8.12-22-pve or later (PVE 8.x, PBS 3.x, PMG 8.x)",
+      "- pve-container >= 6.1.5 (PVE 9.x)",
+      "- pve-container >= 5.3.5 (PVE 8.x)"
+    ]
+  }
+}

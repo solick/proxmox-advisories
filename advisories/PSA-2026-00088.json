@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00088",
+  "aliases": [
+    "PSA-2026-00088-1"
+  ],
+  "published": "2026-11-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Shell command injection via volume name — libpve-guest-common-perl, libpve-storage-perl, qemu-server, fixed in 6.0.7, 9.1.15, 9.2.15",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-guest-common-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-storage-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "qemu-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-875369"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 875369,
+    "fixed_in_raw": [
+      "- libpve-guest-common-perl >= 6.0.7",
+      "- libpve-storage-perl >= 9.1.15",
+      "- qemu-server >= 9.2.15"
+    ]
+  }
+}

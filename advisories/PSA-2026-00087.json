@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00087",
+  "aliases": [
+    "PSA-2026-00087-1"
+  ],
+  "published": "2026-11-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Missing privilege check in sync-job modification allows denial of service — proxmox-backup-server, fixed in 4.2.9-1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.9-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875367"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pbs"
+    ],
+    "revision": 1,
+    "forum_post_id": 875367,
+    "fixed_in_raw": [
+      "- proxmox-backup-server >= 4.2.9-1"
+    ]
+  }
+}

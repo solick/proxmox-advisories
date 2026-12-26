@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00081",
+  "aliases": [
+    "PSA-2026-00081-1"
+  ],
+  "published": "2026-11-02T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "User impersonation via inconsistent ticket encoding — libpve-common-perl, fixed in 9.2.5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-common-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-874776"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 874776,
+    "fixed_in_raw": [
+      "- libpve-common-perl >= 9.2.5"
+    ]
+  }
+}

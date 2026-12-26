@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00132",
+  "aliases": [
+    "PSA-2026-00132-1"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Arbitrary file write via host-managed DHCP integration for containers — lxc-pve, pve-container, fixed in 7.0.0-3, 6.1.30",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "lxc-pve"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.0-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878807"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 878807,
+    "fixed_in_raw": [
+      "- lxc-pve >= 7.0.0-3",
+      "- pve-container >= 6.1.30"
+    ]
+  }
+}

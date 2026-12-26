@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00031",
+  "aliases": [
+    "CVE-2026-31405",
+    "CVE-2026-31414",
+    "CVE-2026-31420",
+    "CVE-2026-31501",
+    "CVE-2026-31589",
+    "CVE-2026-31633",
+    "CVE-2026-31636",
+    "CVE-2026-31705",
+    "CVE-2026-43198",
+    "CVE-2026-43379",
+    "CVE-2026-43465",
+    "CVE-2026-46137",
+    "CVE-2026-46155",
+    "CVE-2026-46315",
+    "CVE-2026-46331",
+    "CVE-2026-53176",
+    "CVE-2026-53212",
+    "PSA-2026-00031-1"
+  ],
+  "published": "2026-07-20T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Several vulnerabilities found in the Linux kernel — proxmox-kernel, fixed in 6.17.13-18",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-18"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-862413"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 862413,
+    "fixed_in_raw": [
+      "- proxmox-kernel-6.17.13-18-pve(-signed) (Trixie based releases)"
+    ]
+  }
+}

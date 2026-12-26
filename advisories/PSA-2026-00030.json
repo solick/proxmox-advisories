@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00030",
+  "aliases": [
+    "CVE-2025-71289",
+    "CVE-2026-23469",
+    "CVE-2026-31420",
+    "CVE-2026-31486",
+    "CVE-2026-31560",
+    "CVE-2026-43083",
+    "CVE-2026-43197",
+    "CVE-2026-43198",
+    "CVE-2026-43465",
+    "CVE-2026-46158",
+    "CVE-2026-46170",
+    "CVE-2026-46275",
+    "CVE-2026-46315",
+    "CVE-2026-46325",
+    "CVE-2026-46331",
+    "CVE-2026-53176",
+    "CVE-2026-53212",
+    "PSA-2026-00030-1"
+  ],
+  "published": "2026-07-20T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Several vulnerabilities found in the Linux kernel — proxmox-kernel, fixed in 6.8.12-36",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-36"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-862412"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 862412,
+    "fixed_in_raw": [
+      "- proxmox-kernel-6.8.12-36-pve(-signed) (Bookworm based releases)"
+    ]
+  }
+}

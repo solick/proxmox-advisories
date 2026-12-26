@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00005",
+  "aliases": [
+    "CVE-2024-45774",
+    "CVE-2024-45775",
+    "CVE-2024-45776",
+    "CVE-2024-45777",
+    "CVE-2024-45778",
+    "CVE-2024-45779",
+    "CVE-2024-45780",
+    "CVE-2024-45781",
+    "CVE-2024-45782",
+    "CVE-2024-45783",
+    "CVE-2025-0622",
+    "CVE-2025-0624",
+    "CVE-2025-0677",
+    "CVE-2025-0678",
+    "CVE-2025-0684",
+    "CVE-2025-0685",
+    "CVE-2025-0686",
+    "CVE-2025-0689",
+    "CVE-2025-0690",
+    "CVE-2025-1118",
+    "CVE-2025-1125",
+    "PSA-2025-00005-1"
+  ],
+  "published": "2025-03-06T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Various SecureBoot bypasses, data integrity violations and sensitive data leaks in Grub — grub-pc-bin, grub-efi-amd64-bin, grub-efi-amd64-unsigned, grub-efi-amd64-signed, proxmox-secure-boot-policies, proxmox-secure-boot-policies-amd64-signed, fixed in 2.06-13+pmx5, 1+2.06+13+pmx5, 0.0~git20240117.c443a5f-5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "grub-pc-bin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.06-13+pmx5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "grub-efi-amd64-bin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.06-13+pmx5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "grub-efi-amd64-unsigned"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.06-13+pmx5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "grub-efi-amd64-signed"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1+2.06+13+pmx5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-secure-boot-policies"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.0~git20240117.c443a5f-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-secure-boot-policies-amd64-signed"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.0~git20240117.c443a5f-5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-753678"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-753680"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-753679"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve",
+      "pbs",
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 753678,
+    "fixed_in_raw": [
+      "- grub-pc-bin (>= 2.06-13+pmx5)",
+      "- grub-efi-amd64-bin (>= 2.06-13+pmx5)",
+      "- grub-efi-amd64-unsigned (>= 2.06-13+pmx5)",
+      "- grub-efi-amd64-signed (>= 1+2.06+13+pmx5)",
+      "- proxmox-secure-boot-policies (>= 0.0~git20240117.c443a5f-5)",
+      "- proxmox-secure-boot-policies-amd64-signed (>= 0.0~git20240117.c443a5f-5)",
+      "To fully prevent downgrade attacks after upgrading to fixed versions of the packages, see the instructions in our wiki:",
+      "https://pve.proxmox.com/wiki/Secure_Boot_Setup#Setting_a_Stricter_Revocation_Policy"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00007",
+  "aliases": [
+    "CVE-2023-40547",
+    "CVE-2023-40546",
+    "CVE-2023-40548",
+    "CVE-2023-40551",
+    "PSA-2024-00007-1"
+  ],
+  "published": "2024-06-28T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Shim bootloader remote code execution via http response — shim-unsigned, shim-signed, fixed in 15.8, 1.40+pmx1+15.8",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "shim-unsigned"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "shim-signed"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.40+pmx1+15.8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-678937"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-678940"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-678938"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve",
+      "pbs",
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 678937,
+    "fixed_in_raw": [
+      "shim-unsigned >= 15.8, shim-signed >= 1.40+pmx1+15.8 (Proxmox VE 8.x, Proxmox Backup Server 3.x, Proxmox Mail Gateway 8.x)",
+      "Bullseye-based Proxmox products do not ship a custom version of shim, refer to Debian's security tracker if manual secure boot is in use."
+    ]
+  }
+}

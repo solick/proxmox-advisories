@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00033",
+  "aliases": [
+    "PSA-2026-00033-1"
+  ],
+  "published": "2026-08-03T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Authenticated Remote Code Execution via custom_check_path setting — pmg-api, fixed in 9.1.1, 8.2.12",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2.12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-864206"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 864206,
+    "fixed_in_raw": [
+      "- pmg-api >= 9.1.1 (PMG 9.x)",
+      "- pmg-api >= 8.2.12 (PMG 8.x)"
+    ]
+  }
+}

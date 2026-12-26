@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00008",
+  "aliases": [
+    "PSA-2025-00008-1"
+  ],
+  "published": "2025-04-17T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "UI: Missing HTML-encoding of potentially user-provided data — pve-manager, proxmox-widget-toolkit, fixed in 8.3.7, 4.3.10",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.3.10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-764655"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 764655,
+    "fixed_in_raw": [
+      "pve-manager >= 8.3.7, proxmox-widget-toolkit >= 4.3.10"
+    ]
+  }
+}

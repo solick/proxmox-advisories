@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00012",
+  "aliases": [
+    "PSA-2024-00012-1"
+  ],
+  "published": "2024-12-12T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Proxmox Mail Gateway: unexpected handling of single-part attachments — version, fixed in 8.1.5",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "version"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.1.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-728656"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 728656,
+    "fixed_in_raw": [
+      "- pmg-api version 8.1.5"
+    ]
+  }
+}

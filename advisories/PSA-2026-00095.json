@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00095",
+  "aliases": [
+    "PSA-2026-00095-1"
+  ],
+  "published": "2026-11-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Broken privilege checks when modifying container NICs — pve-container, fixed in 6.1.17",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.17"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-875382"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 875382,
+    "fixed_in_raw": [
+      "- pve-container >= 6.1.17"
+    ]
+  }
+}

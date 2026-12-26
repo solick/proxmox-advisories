@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00144",
+  "aliases": [
+    "GHSA-h6cx-vwvv-2xf4",
+    "CVE-2026-157310",
+    "CVE-2026-157311",
+    "CVE-2026-157312",
+    "CVE-2026-157313",
+    "CVE-2026-157866",
+    "PSA-2026-00144-1"
+  ],
+  "published": "2026-12-22T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "spiceterm and vncterm code execution vulnerabilities — spiceterm, vncterm, fixed in 3.4.3, 1.9.3",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "spiceterm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "vncterm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.9.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878896"
+    },
+    {
+      "type": "WEB",
+      "url": "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 878896,
+    "fixed_in_raw": [
+      "- spiceterm >= 3.4.3",
+      "- vncterm >= 1.9.3"
+    ]
+  }
+}

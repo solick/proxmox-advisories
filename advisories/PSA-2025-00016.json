@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00016",
+  "aliases": [
+    "CVE-2025-40300",
+    "PSA-2025-00016-1"
+  ],
+  "published": "2025-09-17T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Spectre branch target injection from VM guests (\"VMScape\") — version, fixed in 6.14.11-2, 6.14.8-3~bpo12+1, 6.8.12-15",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "version"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.14.11-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "version"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.14.8-3~bpo12+1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.8.12-15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-801640"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-801641"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-801642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://comsec.ethz.ch/research/mic...ch-predictor-isolation-in-cloud-environments/"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve",
+      "pbs",
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 801640,
+    "fixed_in_raw": [
+      "For Debian Trixie based releases, like Proxmox VE 9, Proxmox Backup Server 4 or Proxmox Datacenter Manager Beta:",
+      "- Package proxmox-kernel-6.14.11-2-pve-signed in version 6.14.11-2",
+      "For Debian Bookworm based releases, like Proxmox VE 8, Proxmox Backup Server 3 or Proxmox Mail Gateway 8:",
+      "- Package proxmox-kernel-6.14.8-3-bpo12-pve-signed in version 6.14.8-3~bpo12+1",
+      "- Package proxmox-kernel-6.8.12-15-pve-signed in version 6.8.12-15"
+    ]
+  }
+}

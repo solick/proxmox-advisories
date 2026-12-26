@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00099",
+  "aliases": [
+    "PSA-2026-00099-1"
+  ],
+  "published": "2026-11-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Incomplete validation of UPID when handling \"stop task\" API requests — librust-proxmox-rest-server-dev, proxmox-backup-server, proxmox-datacenter-manager, fixed in 1.1.1-1, 4.2.7-1, 1.1.8",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "librust-proxmox-rest-server-dev"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.1-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.7-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-datacenter-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875387"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875386"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pbs",
+      "pdm"
+    ],
+    "revision": 1,
+    "forum_post_id": 875387,
+    "fixed_in_raw": [
+      "- librust-proxmox-rest-server-dev >= 1.1.1-1",
+      "- proxmox-backup-server >= 4.2.7-1",
+      "- proxmox-datacenter-manager >= 1.1.8"
+    ]
+  }
+}

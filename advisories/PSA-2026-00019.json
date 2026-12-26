@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00019",
+  "aliases": [
+    "CVE-2026-43284",
+    "CVE-2026-43500",
+    "PSA-2026-00019-2"
+  ],
+  "published": "2026-05-08T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"DirtyFrag\" Local Privilege Escalation — fixed, proxmox-kernel, fixed in 7.0, 7.0.2-2, 6.17.13-7, 6.14.11-8, 6.8.12-23, 6.14.11-8-pve-bpo12",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "fixed"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.2-2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.14"
+            },
+            {
+              "fixed": "6.14.11-8-pve-bpo12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-851849"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/V4bel/dirtyfrag"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 2,
+    "forum_post_id": 851849,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.2-2-pve or later (Trixie-based PBS 4.x)[1]",
+      "- proxmox-kernel-6.17.13-7-pve or later (Trixie-based products, PVE 9.x, PBS 4.x, PMG 9.x, PDM 1.x)",
+      "- proxmox-kernel-6.14.11-8-pve or later (Trixie-based products, PVE 9.x, PBS 4.x, PMG 9.x, PDM 1.x)",
+      "- proxmox-kernel-6.8.12-23-pve or later (Bookworm-based products, PVE 8.x, PBS 3.x, PMG 8.x)",
+      "- proxmox-kernel-6.14.11-8-pve-bpo12 or later (Bookworm-based products, PVE 8.x, PBS 3.x, PMG 8.x)",
+      "1: the fixed 7.0 kernel is available on *-no-subscription for PVE, PMG and PDM at the time of the publication of this advisory"
+    ]
+  }
+}

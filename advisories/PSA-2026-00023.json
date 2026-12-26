@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00023",
+  "aliases": [
+    "PSA-2026-00023-1"
+  ],
+  "published": "2026-05-21T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "LXC config injection / local privilege escalation via env property — pve-container, fixed in 6.1.8",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-container"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-853770"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 853770,
+    "fixed_in_raw": [
+      "- pve-container 6.1.8 or later (PVE 9.x)",
+      "- PVE 8.x was not affected"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00004",
+  "aliases": [
+    "PSA-2024-00004-1"
+  ],
+  "published": "2024-03-28T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "LDAP: missing schema validation for synced attributes — libpve-access-control, fixed in 8.1.1, 7.4.3",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "libpve-access-control"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.1.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bullseye",
+        "name": "libpve-access-control"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.4.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-676282"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 676282,
+    "fixed_in_raw": [
+      "- libpve-access-control >= 8.1.1 (Proxmox Virtual Environment 8.x)",
+      "- libpve-access-control >= 7.4.3 (Proxmox Virtual Environment 7.x)"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00013",
+  "aliases": [
+    "PSA-2025-00013-1"
+  ],
+  "published": "2025-08-14T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "stored XSS in config values — pve-manager, fixed in 9.0.5, 8.4.11",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.4.11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-792010"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 792010,
+    "fixed_in_raw": [
+      "- pve-manager >= 9.0.5 (PVE 9.x)",
+      "- pve-manager >= 8.4.11 (PVE 8.x)"
+    ]
+  }
+}

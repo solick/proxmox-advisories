@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00047",
+  "aliases": [
+    "PSA-2026-00047-1"
+  ],
+  "published": "2026-09-21T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "newline injection into firewall config files — pve-firewall, libpve-common-perl, fixed in 6.0.6, 9.2.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-firewall"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-common-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-870404"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 870404,
+    "fixed_in_raw": [
+      "- pve-firewall >= 6.0.6",
+      "- libpve-common-perl >= 9.2.2"
+    ]
+  }
+}

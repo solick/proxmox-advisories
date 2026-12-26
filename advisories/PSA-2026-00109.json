@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00109",
+  "aliases": [
+    "PSA-2026-00109-1"
+  ],
+  "published": "2026-11-26T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "XSS in storage/Ceph views — pve-manager, proxmox-widget-toolkit, fixed in 9.2.27, 5.2.13",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.2.13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876872"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 876872,
+    "fixed_in_raw": [
+      "- pve-manager >= 9.2.27",
+      "- proxmox-widget-toolkit >= 5.2.13"
+    ]
+  }
+}

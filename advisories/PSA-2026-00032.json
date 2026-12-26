@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00032",
+  "aliases": [
+    "CVE-2026-64531",
+    "PSA-2026-00032-1"
+  ],
+  "published": "2026-07-29T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"OVSWrap\" local privilege escalation issue in OpenVSwitch — proxmox-kernel, fixed in 7.0.14-8, 6.17.13-21, 6.8.12-39",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.14-8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.17"
+            },
+            {
+              "fixed": "6.17.13-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-39"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-863604"
+    },
+    {
+      "type": "WEB",
+      "url": "https://heyitsas.im/posts/ovswrap/"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 863604,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.14-8-pve(-signed) (Trixie-based products)",
+      "- proxmox-kernel-6.17.13-21-pve(-signed) (Trixie-based products)",
+      "- proxmox-kernel-6.8.12-39-pve(-signed) (Bookworm based releases)"
+    ]
+  }
+}

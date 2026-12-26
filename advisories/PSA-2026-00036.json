@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00036",
+  "aliases": [
+    "CVE-2026-64561",
+    "PSA-2026-00036-1"
+  ],
+  "published": "2026-08-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"Zapscape\" KVM guest to host escape on x86_64 — proxmox-kernel, fixed in 7.0.14-9, 6.8.12-40",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.14-9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.12-40"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-865179"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/V4bel/Zapscape"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 865179,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.14-9-pve(-signed) (Trixie based products)",
+      "- proxmox-kernel-6.8.12-40-pve(-signed) (Bookworm based products)"
+    ]
+  }
+}

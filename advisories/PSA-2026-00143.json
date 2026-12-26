@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00143",
+  "aliases": [
+    "PSA-2026-00143-1"
+  ],
+  "published": "2026-12-22T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Proxmox Backup Server Denial of Service via serde_json — proxmox-backup-server, librust-proxmox-shared-cache-dev, fixed in 4.2.16-1, 1.0.1-1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.16-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "librust-proxmox-shared-cache-dev"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.1-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878888"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pbs"
+    ],
+    "revision": 1,
+    "forum_post_id": 878888,
+    "fixed_in_raw": [
+      "- proxmox-backup-server >= 4.2.16-1",
+      "- librust-proxmox-shared-cache-dev >= 1.0.1-1"
+    ]
+  }
+}

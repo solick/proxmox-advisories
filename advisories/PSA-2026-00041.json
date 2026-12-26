@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00041",
+  "aliases": [
+    "PSA-2026-00041-1"
+  ],
+  "published": "2026-08-13T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "missing filename reference validation in backup manifests — proxmox-backup-server, fixed in 4.2.5-1, 3.4.9-1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-backup-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.5-1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.9-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-865700"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pbs"
+    ],
+    "revision": 1,
+    "forum_post_id": 865700,
+    "fixed_in_raw": [
+      "- proxmox-backup-server >= 4.2.5-1 (PBS 4.x)",
+      "- proxmox-backup-server >= 3.4.9-1 (PBS 3.x)"
+    ]
+  }
+}

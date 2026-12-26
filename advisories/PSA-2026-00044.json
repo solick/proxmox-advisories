@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00044",
+  "aliases": [
+    "PSA-2026-00044-1"
+  ],
+  "published": "2026-09-10T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "XSS in various UI components — pve-manager, proxmox-widget-toolkit, fixed in 9.2.11, 5.2.8, 8.4.21, 4.3.18",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.2.11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:trixie",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.2.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.4.21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox:bookworm",
+        "name": "proxmox-widget-toolkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.3.18"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-868981"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 868981,
+    "fixed_in_raw": [
+      "- pve-manager >= 9.2.11 (PVE 9.x)",
+      "- proxmox-widget-toolkit >= 5.2.8 (PVE 9.x)",
+      "- pve-manager >= 8.4.21 (PVE 8.x)",
+      "- proxmox-widget-toolkit >= 4.3.18 (PVE 8.x)"
+    ]
+  }
+}

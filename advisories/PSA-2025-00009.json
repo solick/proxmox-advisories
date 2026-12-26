@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2025-00009",
+  "aliases": [
+    "PSA-2025-00009-1"
+  ],
+  "published": "2025-04-17T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "Ceph management: limited privileged file creation vulnerability — pve-manager, libpve-common-perl, fixed in 8.3.6, 8.3.1",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "libpve-common-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-764656"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pve.proxmox.com/pve-docs/pve-admin-guide.html#_privileges"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 764656,
+    "fixed_in_raw": [
+      "pve-manager >= 8.3.6, libpve-common-perl >= 8.3.1"
+    ]
+  }
+}

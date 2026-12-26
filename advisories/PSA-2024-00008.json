@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00008",
+  "aliases": [
+    "CVE-2024-41090",
+    "CVE-2024-41091",
+    "PSA-2024-00008-1"
+  ],
+  "published": "2024-07-29T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "kernel: DoS via short ethernet frames over tun/tap interfaces — later, proxmox-kernel, fixed in 5.15, 6.8.8-4, 6.5.13-6",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox:bullseye",
+        "name": "later"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.8"
+            },
+            {
+              "fixed": "6.8.8-4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.5"
+            },
+            {
+              "fixed": "6.5.13-6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-688609"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.openwall.com/lists/oss-security/2024/07/24/4"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 688609,
+    "fixed_in_raw": [
+      "- proxmox-kernel-6.8.8-4-pve or later (for the 6.8 kernel series in Proxmox VE 8)",
+      "- proxmox-kernel-6.5.13-6-pve or later (for the 6.5 kernel series in Proxmox VE 8)",
+      "- pve-kernel-5.15.158-2-pve or any later 5.15 based package (for Proxmox VE 7)"
+    ]
+  }
+}

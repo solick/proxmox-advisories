@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00016",
+  "aliases": [
+    "PSA-2024-00016-1"
+  ],
+  "published": "2024-12-18T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "XSS via Qemu guest agent response — pve-manager, fixed in 8.3.2",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pve-manager"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-730691"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 730691,
+    "fixed_in_raw": [
+      "pve-manager >= 8.3.2"
+    ]
+  }
+}

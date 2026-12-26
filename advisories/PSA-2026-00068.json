@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2026-00068",
+  "aliases": [
+    "CVE-2026-99999",
+    "PSA-2026-00068-1"
+  ],
+  "published": "2026-10-16T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "\"PwnEscape\" Guest-to-Host KVM Escape — proxmox-kernel, fixed in 7.0.14-24",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "proxmox-kernel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "fixed": "7.0.14-24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-873167"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pwn.ai/blog/pwnescape"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pve"
+    ],
+    "revision": 1,
+    "forum_post_id": 873167,
+    "fixed_in_raw": [
+      "- proxmox-kernel-7.0.14-24-pve(-signed)"
+    ]
+  }
+}

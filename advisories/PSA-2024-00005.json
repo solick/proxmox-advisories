@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.6.0",
+  "id": "PSA-2024-00005",
+  "aliases": [
+    "CVE-2023-51764",
+    "PSA-2024-00005-1"
+  ],
+  "published": "2024-03-28T00:00:00Z",
+  "modified": "2026-12-26T17:54:12Z",
+  "summary": "SMTP Smuggling — pmg-api, fixed in 8.0.10, 7.3-11",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Proxmox",
+        "name": "pmg-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.0.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.3-11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-676283"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.postfix.org/smtp-smuggling.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://forum.proxmox.com/threads/smtp-smuggling-mitigation.138576/"
+    }
+  ],
+  "database_specific": {
+    "products": [
+      "pmg"
+    ],
+    "revision": 1,
+    "forum_post_id": 676283,
+    "fixed_in_raw": [
+      "- pmg-api >= 8.0.10 (Proxmox Mail Gateway 8.x)",
+      "- pmg-api >= 7.3-11 (Proxmox Mail Gateway 7.x)"
+    ]
+  }
+}
