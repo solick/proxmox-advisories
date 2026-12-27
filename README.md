@@ -16,7 +16,7 @@ to Mattermost instead — a missing entry beats a half-read one.
 | Path | Content |
 |---|---|
 | `advisories/PSA-YYYY-NNNNN.json` | one OSV 1.6 document per advisory |
-| `index.json` | `{generated, advisories: [{id, modified, path}]}` |
+| `index.json` | `{generated, advisories: [{id, modified, revision, path}]}` |
 
 ## Conventions
 
