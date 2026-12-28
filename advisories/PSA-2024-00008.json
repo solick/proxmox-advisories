@@ -7,28 +7,9 @@
     "PSA-2024-00008-1"
   ],
   "published": "2024-07-29T00:00:00Z",
-  "modified": "2026-12-26T17:55:41Z",
-  "summary": "kernel: DoS via short ethernet frames over tun/tap interfaces — later, proxmox-kernel, fixed in 5.15, 6.8.8-4, 6.5.13-6",
+  "modified": "2026-12-28T23:49:49Z",
+  "summary": "kernel: DoS via short ethernet frames over tun/tap interfaces — proxmox-kernel, fixed in 6.8.8-4, 6.5.13-6, 5.15.158-2",
   "affected": [
-    {
-      "package": {
-        "ecosystem": "Proxmox:bullseye",
-        "name": "later"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "0"
-            },
-            {
-              "fixed": "5.15"
-            }
-          ]
-        }
-      ]
-    },
     {
       "package": {
         "ecosystem": "Proxmox",
@@ -54,6 +35,17 @@
             },
             {
               "fixed": "6.5.13-6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.15"
+            },
+            {
+              "fixed": "5.15.158-2"
             }
           ]
         }

@@ -5,13 +5,13 @@
     "PSA-2024-00012-1"
   ],
   "published": "2024-12-12T00:00:00Z",
-  "modified": "2026-12-26T17:55:41Z",
-  "summary": "Proxmox Mail Gateway: unexpected handling of single-part attachments — version, fixed in 8.1.5",
+  "modified": "2026-12-28T23:49:49Z",
+  "summary": "Proxmox Mail Gateway: unexpected handling of single-part attachments — pmg-api, fixed in 8.1.5",
   "affected": [
     {
       "package": {
         "ecosystem": "Proxmox",
-        "name": "version"
+        "name": "pmg-api"
       },
       "ranges": [
         {

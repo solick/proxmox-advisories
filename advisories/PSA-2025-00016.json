@@ -6,20 +6,20 @@
     "PSA-2025-00016-1"
   ],
   "published": "2025-09-17T00:00:00Z",
-  "modified": "2026-12-26T17:55:41Z",
-  "summary": "Spectre branch target injection from VM guests (\"VMScape\") — version, fixed in 6.14.11-2, 6.14.8-3~bpo12+1, 6.8.12-15",
+  "modified": "2026-12-28T23:49:49Z",
+  "summary": "Spectre branch target injection from VM guests (\"VMScape\") — proxmox-kernel, fixed in 6.14.11-2, 6.14.8-3-bpo12, 6.8.12-15",
   "affected": [
     {
       "package": {
         "ecosystem": "Proxmox:trixie",
-        "name": "version"
+        "name": "proxmox-kernel"
       },
       "ranges": [
         {
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "6.14"
             },
             {
               "fixed": "6.14.11-2"
@@ -31,17 +31,17 @@
     {
       "package": {
         "ecosystem": "Proxmox:bookworm",
-        "name": "version"
+        "name": "proxmox-kernel"
       },
       "ranges": [
         {
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "6.14"
             },
             {
-              "fixed": "6.14.8-3~bpo12+1"
+              "fixed": "6.14.8-3-bpo12"
             }
           ]
         },
@@ -49,7 +49,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "6.8"
             },
             {
               "fixed": "6.8.12-15"
